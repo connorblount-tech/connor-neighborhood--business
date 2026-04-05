@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connor's Neighborhood Services</title>
+<style>
+body{font-family:Arial, Helvetica, sans-serif;margin:0;background:#f2f6f7;color:#333}
+header{background:#3cb371;color:white;text-align:center;padding:45px 20px}
+header h1{margin:0;font-size:38px}
+nav{background:#222;text-align:center;padding:12px}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+section{max-width:1050px;margin:auto;padding:45px 20px}
+h2{text-align:center;color:#2e8b57;margin-bottom:30px}
+.grid{display:flex;flex-wrap:wrap;gap:25px;justify-content:center}
+.card{background:white;border-radius:12px;padding:20px;width:260px;box-shadow:0 6px 14px rgba(0,0,0,0.12);text-align:center}
+.card img{width:100%;border-radius:8px}
+.price{color:#27ae60;font-weight:bold;margin-top:6px;font-size:18px}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+th,td{border:1px solid #ddd;padding:10px;text-align:center}
+th{background:#3cb371;color:white}
+form{background:white;padding:25px;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,0.1);max-width:520px;margin:auto}
+input,select,textarea{width:100%;padding:10px;margin-bottom:12px}
+button{background:#3cb371;color:white;border:none;padding:14px;font-size:16px;border-radius:8px;cursor:pointer;width:100%}
+footer{background:#222;color:white;text-align:center;padding:25px;margin-top:40px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Connor's Neighborhood Services</h1>
+<p><b>Friendly local help for your pets and your home</b></p>
+<p>Dog Walking • Trash Can Service</p>
+</header>
+
+<nav>
+<a href="#dogs">Dog Walking</a>
+<a href="#trash">Trash Service</a>
+<a href="#prices">Prices</a>
+<a href="#signup">Sign Up</a>
+</nav>
+
+<section id="dogs">
+<h2>Dog Walking Services</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Quick+Walk"><h3>Quick Walk</h3><p>A short walk so your dog can get outside.</p><p class="price">$5</p><p>10–15 minutes</p></div>
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Standard+Walk"><h3>Standard Walk</h3><p>A normal neighborhood walk.</p><p class="price">$10</p><p>About 30 minutes</p></div>
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Long+Walk"><h3>Long Walk</h3><p>Perfect for energetic dogs.</p><p class="price">$15</p><p>45–60 minutes</p></div>
+</div>
+</section>
+
+<section id="trash">
+<h2>Trash Can Service</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Take+Out+Bins"><h3>Take Bins Out</h3><p>I take your bins to the curb before pickup.</p><p class="price">$3</p></div>
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Bring+Bins+Back"><h3>Bring Bins Back</h3><p>I bring your bins back after pickup.</p><p class="price">$3</p></div>
+<div class="card"><img src="https://via.placeholder.com/250x140?text=Full+Trash+Service"><h3>Full Trash Service</h3><p>I take them out and bring them back.</p><p class="price">$5 per week</p></div>
+</div>
+</section>
+
+<section id="prices">
+<h2>Simple Price Chart</h2>
+<table>
+<tr><th>Service</th><th>Price</th><th>Details</th></tr>
+<tr><td>Quick Dog Walk</td><td>$5</td><td>10–15 minutes</td></tr>
+<tr><td>Standard Dog Walk</td><td>$10</td><td>About 30 minutes</td></tr>
+<tr><td>Long Dog Walk</td><td>$15</td><td>45–60 minutes</td></tr>
+<tr><td>Take Trash Bins Out</td><td>$3</td><td>Before pickup</td></tr>
+<tr><td>Bring Trash Bins Back</td><td>$3</td><td>After pickup</td></tr>
+<tr><td>Full Trash Service</td><td>$5/week</td><td>Out + back</td></tr>
+</table>
+</section>
+
+<section id="signup">
+<h2>Reserve a Service</h2>
+<form>
+<label>Your Name</label><input type="text">
+<label>Address</label><input type="text">
+<label>Email or Phone</label><input type="text">
+<label>Service</label>
+<select>
+<option>Quick Dog Walk</option>
+<option>Standard Dog Walk</option>
+<option>Long Dog Walk</option>
+<option>Take Trash Bins Out</option>
+<option>Bring Trash Bins Back</option>
+<option>Full Trash Service</option>
+</select>
+<label>Day</label>
+<select>
+<option>Monday</option>
+<option>Tuesday</option>
+<option>Wednesday</option>
+<option>Thursday</option>
+<option>Friday</option>
+<option>Saturday</option>
+<option>Sunday</option>
+</select>
+<label>Preferred Time</label>
+<select>
+<option>Morning</option>
+<option>After School</option>
+<option>Evening</option>
+<option>Weekend</option>
+</select>
+<label>Notes</label>
+<textarea placeholder="Anything important I should know?"></textarea>
+<button>Submit Request</button>
+</form>
+</section>
+
+<footer>
+<p>Connor's Neighborhood Services</p>
+<p>Reliable help from your neighborhood</p>
+</footer>
+
+</body>
+</html>
